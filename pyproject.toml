@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "fastapi-idempotency-key"
+version = "1.0.0"
+description = "Stripe-style Idempotency-Key middleware for FastAPI — replay-safe POST/PATCH with reuse-attack detection"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Yabs Mullo Ouma", email = "yabsmullo0@gmail.com" }]
+keywords = ["fastapi", "idempotency", "middleware", "payments", "api-design"]
+requires-python = ">=3.10"
+dependencies = ["starlette>=0.27"]
+
+[project.optional-dependencies]
+dev = ["fastapi>=0.100", "httpx>=0.24", "pytest>=7"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
